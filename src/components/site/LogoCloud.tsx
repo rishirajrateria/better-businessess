@@ -10,7 +10,7 @@ const clients: { name: string; src: string; h: number }[] = [
   { name: "C&Co", src: "/clients/c-and-co.png", h: 40 },
   { name: "Lèlior", src: "/clients/lelior.png", h: 22 },
   { name: "Calfo", src: "/clients/calfo.png", h: 18 },
-  { name: "Universal Studios Singapore", src: "/clients/universal-studios-singapore.png", h: 30 },
+  { name: "Universal Studios Singapore", src: "/clients/universal-studios-singapore.png", h: 33 },
   { name: "R", src: "/clients/r-stamp.png", h: 30 },
   { name: "Venuti Mayoka", src: "/clients/venuti-mayoka.png", h: 20 },
   { name: "Drain", src: "/clients/drain.png", h: 30 },

@@ -24,7 +24,7 @@ const logos = [
   { slug: "venuti-mayoka", name: "Venuti Mayoka", file: "strip.webp", crop: [1647, 93, 277, 35], alpha: light(208, 248) },
   { slug: "drain", name: "Drain", file: "drain.png", crop: [0, 0, 272, 81], alpha: dark },
   { slug: "bia", name: "BIA", file: "bia.png", alpha: dark },
-  { slug: "universal-studios-singapore", name: "Universal Studios Singapore", file: "universal-studios-singapore.png", crop: [30, 212, 840, 156], alpha: warm },
+  { slug: "universal-studios-singapore", name: "Universal Studios Singapore", file: "universal-studios-singapore.png", crop: [30, 192, 840, 176], alpha: warm },
 ];
 
 for (const l of logos) {
